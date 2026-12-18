@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>タロットの間 | 翼樹〜Arcana〜</title>
+<meta name="description" content="古い札の絵から、なぜを探す部屋。タロットの歴史と絵を、時代の違う札で見比べます。占いや鑑定はしていません。">
+<meta property="og:title" content="タロットの間 | 翼樹〜Arcana〜">
+<meta property="og:description" content="古い札の絵から、なぜを探す部屋。タロットの歴史と絵を、時代の違う札で見比べます。占いや鑑定はしていません。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tubaki-arcana.com/tarot/">
+<meta property="og:image" content="https://tubaki-arcana.com/tarot/img/01_og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" href="../fonts/TsubakiHisokaFuda-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  :root { --ink:#1c1a17; --paper:#ece7dc; --sumi:#3a362f; --sumi-soft:#5a554c; --akane:#b0413e; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Zen Old Mincho',serif; background:var(--paper); color:var(--sumi); line-height:1.9; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; height:auto; display:block; }
+  .hero { background:var(--ink); color:#d9d4c8; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:4.5rem 1.5rem 3.8rem; }
+  .hero .dot { width:8px; height:8px; border-radius:50%; background:var(--akane); margin-bottom:1.6rem; }
+  .hero .kicker { font-size:0.9rem; letter-spacing:0.3em; color:#a39c8d; margin-bottom:1rem; }
+  .hero h1 { font-size:clamp(1.35rem,4.6vw,2.1rem); font-weight:700; letter-spacing:0.14em; color:#efeade; line-height:1.7; text-wrap:balance; }
+  .hero h1.fuda { font-family:"TsubakiFuda","Zen Old Mincho",serif; font-weight:400; font-size:clamp(1.9rem,6vw,2.9rem); letter-spacing:0.3em; }
+  .hero .copy { margin-top:1.2rem; font-size:0.92rem; letter-spacing:0.18em; color:#a39c8d; }
+  .hero .back { margin-top:1.8rem; font-size:0.88rem; letter-spacing:0.25em; color:#a39c8d; border-bottom:1px solid #6d675c; padding-bottom:1px; }
+  .hero .back:hover { color:#d9d4c8; }
+  section { max-width:880px; margin:0 auto; padding:3.8rem 1.5rem 2rem; }
+  h2 { font-size:1.2rem; letter-spacing:0.3em; text-align:center; margin-bottom:0.8rem; font-weight:700; }
+  h2::after { content:""; display:block; width:34px; height:1px; background:var(--sumi-soft); margin:1.1rem auto 0; }
+  .lead { text-align:center; font-size:0.98rem; color:var(--sumi); margin-top:1.4rem; text-wrap:pretty; }
+  .note { text-align:center; font-size:0.88rem; color:var(--sumi-soft); margin-top:1rem; text-wrap:pretty; }
+  .mv-wrap { margin-top:2.4rem; }
+  .mv-frame { border:1px solid #4a453c; background:var(--ink); padding:10px; box-shadow:0 10px 26px rgba(28,26,23,0.18); }
+  .mv-frame iframe { display:block; width:100%; aspect-ratio:16/9; border:0; }
+  .mv-caption { text-align:center; font-size:0.9rem; color:var(--sumi-soft); margin-top:1.1rem; letter-spacing:0.1em; }
+  .cards { list-style:none; margin-top:2.6rem; border-top:1px solid #d8d2c4; }
+  .card { display:grid; grid-template-columns:max-content 1fr; gap:0.4rem 1rem; padding:1.6rem 0.2rem; border-bottom:1px solid #d8d2c4; }
+  .card .n { white-space:nowrap; font-size:0.88rem; color:var(--akane); letter-spacing:0.1em; padding-top:0.2em; }
+  .card .name { font-size:1.02rem; letter-spacing:0.06em; }
+  .card .meta { font-size:0.88rem; color:var(--sumi-soft); }
+  .card .hand { margin-top:0.5rem; font-size:0.98rem; }
+  .card .hand b { font-weight:700; border-bottom:1px solid var(--akane); padding-bottom:1px; }
+  .card figure { grid-column:2; margin-top:1rem; max-width:300px; }
+  .card figure img { border:1px solid #cfc8b8; background:#fff; box-shadow:0 8px 20px rgba(28,26,23,0.14); }
+  .card figcaption { font-size:0.88rem; color:var(--sumi-soft); margin-top:0.6rem; line-height:1.7; }
+  .card .ji { display:inline-block; margin-top:0.6rem; font-size:0.88rem; color:var(--sumi-soft); border:1px dashed #b5ae9e; padding:0.1rem 0.7rem; }
+  .src { margin-top:2.2rem; font-size:0.9rem; color:var(--sumi); }
+  .src li { margin:0 0 0.9rem 1.2em; }
+  .src a, .note a { border-bottom:1px solid #8f897c; padding-bottom:1px; }
+  .doors { margin-top:2.4rem; border-top:1px solid #d8d2c4; }
+  .door { display:block; padding:1.35rem 0.4rem; border-bottom:1px solid #d8d2c4; transition:background .35s ease; }
+  .door:hover, .door:focus-visible { background:#f3efe6; }
+  .door .t { font-size:1.02rem; letter-spacing:0.12em; }
+  .door .t::before { content:"▸ "; color:var(--akane); }
+  .door .d { font-size:0.88rem; color:var(--sumi-soft); margin-top:0.15rem; padding-left:1.2em; }
+  .door .soon { font-size:0.88rem; color:var(--akane); letter-spacing:0.15em; padding-left:0.6em; }
+  footer { margin-top:3.5rem; background:var(--ink); color:#a39c8d; text-align:center; padding:3rem 1.5rem 2.4rem; font-size:0.88rem; letter-spacing:0.12em; }
+  footer .fdot { width:6px; height:6px; border-radius:50%; background:var(--akane); margin:0 auto 1.4rem; }
+  footer a { border-bottom:1px solid #6d675c; padding-bottom:1px; }
+  @font-face{font-family:"TsubakiFuda";src:url("../fonts/TsubakiHisokaFuda-Regular.woff2") format("woff2");font-display:swap;}
+  .door .t, .door .d, .card .name, .card .meta, .card figcaption, .src li, .mv-caption { text-wrap:pretty; }
+  @media (max-width:600px) { .card figure { max-width:240px; } .lead br, .note br { display:none; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="dot"></div>
+  <h1 class="fuda">タロットの間</h1>
+  <p class="copy">古い札の絵から、なぜを探します。</p>
+  <a class="back" href="../index.html">◂ 玄関へ戻る</a>
+</header>
+
+<section>
+  <h2>タロットの忘れもの</h2>
+  <p class="lead">一枚の札を、時代のちがう札と並べて、絵のどこが変わったかを見比べます。</p>
+  <p class="note">札の歴史と絵を見比べる部屋です。占いや鑑定はしていません。</p>
+  <div class="doors">
+    <a class="door" href="01.html">
+      <div class="t">第一話　タロットの隠者、なぜ砂時計を持っていた？</div>
+      <div class="d">七枚の札を時代の順に並べて、老人の手元だけを見比べます(動画 15分28秒)</div>
+    </a>
+    <div class="door">
+      <div class="t">第二話　死神<span class="soon">いま、作っています</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>動画の置き場</h2>
+  <div class="doors">
+    <a class="door" href="https://www.youtube.com/@tarot-wasuremono" target="_blank" rel="noopener">
+      <div class="t">タロットの忘れもの(YouTube)</div>
+      <div class="d">語りは、こりゅう。新しい話は、ここに増えていきます</div>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="fdot"></div>
+  <p><a href="../index.html">玄関へ戻る</a></p>
+</footer>
+
+</body>
+</html>
